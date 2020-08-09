@@ -10,6 +10,9 @@ It is recommended to create a folder under the Users directory; do not use the P
 # Running the Program
 
 Double-click the `multichecklist.exe` file to run the program.
+A file called `checklist.db` will be created.
+This file contains the checklist data.
+Data is saved automatically; no user action is required.
 
 ## Main Menu
 
